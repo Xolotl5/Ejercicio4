@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TSDMH_7S21_252_AMM_P1E4</string>
+
+    <string name="titulo">Paso de parametros entre actividades</string>
+    <string name="nombre">Ingresa tu nombre</string>
+    <string name="hint1">Nombre</string>
+    <string name="btnsal">Saludar</string>
+
+
+    <string name="titulo2">Saludo</string>
+
+
+</resources>
